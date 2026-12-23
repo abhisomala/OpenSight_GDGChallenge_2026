@@ -1,12 +1,16 @@
 # OpenSight
 
-**Technology that Adapts to You.**
+**A voice-first assistant for accessible web tasks.**
 
-> An AI-powered voice assistant that replaces screen readers with active, intent-driven task execution: navigating, searching, and acting on behalf of blind and low-vision users.
+OpenSight combines spoken interaction, specialized AI agents and browser automation to help blind and low-vision users research, navigate and complete supported tasks. It explores intent-driven assistance alongside existing accessibility tools, rather than assuming that every screen reader workflow can be replaced.
 
 *Google Developer Groups on Campus Solution Challenge 2026 · Sustainable Development Goal 10 · Sustainable Development Goal 3*
 
 ---
+
+[Watch the demo](https://youtu.be/mI7sG241MZM) · [Developer setup](SETUP.md) · [Architecture and client contract](CONTRACT.md) · [Demo runbook](DEMO.md)
+
+**At a glance:** FastAPI/WebSockets, Python agents, Playwright, Vertex AI and a desktop client, with an Android proof of concept. The documented product-selection demonstration completed in under 60 seconds; see the results below for the comparison conditions. Full authentication enforcement and persistent per-user memory remain roadmap items.
 
 ## Demo
 
