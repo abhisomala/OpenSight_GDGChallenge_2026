@@ -4,7 +4,9 @@
 
 OpenSight combines spoken interaction, specialized AI agents and browser automation to help blind and low-vision users research, navigate and complete supported tasks. It explores intent-driven assistance alongside existing accessibility tools, rather than assuming that every screen reader workflow can be replaced.
 
-*Google Developer Groups on Campus Solution Challenge 2026 · Sustainable Development Goal 10 · Sustainable Development Goal 3*
+**Google Developer Groups on Campus Solution Challenge 2026 · Top 3 in North America**
+
+*SDG 10: Reduced Inequalities · SDG 3: Good Health and Well-Being*
 
 ---
 
@@ -13,6 +15,10 @@ OpenSight combines spoken interaction, specialized AI agents and browser automat
 **At a glance:** FastAPI/WebSockets, Python agents, Playwright, Vertex AI and a desktop client, with an Android proof of concept. The documented product-selection demonstration completed in under 60 seconds; see the results below for the comparison conditions. Full authentication enforcement and persistent per-user memory remain roadmap items.
 
 ## Demo
+
+![OpenSight desktop client showing the active reasoning flow during a research query](readme_assets/opensight_demo.gif)
+
+*Actual desktop demo recording: spoken research and agent reasoning.*
 
 > **[▶ Watch the 2-minute demo](https://youtu.be/mI7sG241MZM)** where OpenSight opens a browser and completes the task live.
 
@@ -107,10 +113,6 @@ OpenSight does all of this with a single spoken sentence per step.
 ---
 
 ## Interface
-
-![OpenSight UI - reasoning flow panel active during a research query](readme_assets/opensight_demo.gif)
-
-*The desktop client (engine + Tkinter UI) during a research query.*
 
 ![The OpenSight Flutter Android voice client advancing through the reasoning flow during a voice request](mobile/readme_assets/opensight_mobile_demo.gif)
 
