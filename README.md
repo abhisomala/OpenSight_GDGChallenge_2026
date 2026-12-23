@@ -283,6 +283,9 @@ Independence is directly correlated with mental health outcomes for people with 
 
 ## Team
 
+Abhijit Somala's contributions included real-time multi-agent orchestration with FastAPI and WebSockets, multimodal inference integration, and inference-latency optimization. The project was built as a team for the GDG on Campus Solution Challenge.
+
+
 Built for the **Google Developer Groups on Campus Solution Challenge 2026**
 
 *Virginia Tech*
